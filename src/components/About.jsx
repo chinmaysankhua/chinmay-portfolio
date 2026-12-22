@@ -6,6 +6,7 @@ const skillGroups = [
     title: "Frontend Development",
     skills: [
       "React.js",
+      "Next.js",
       "JavaScript ES6+",
       "HTML5",
       "CSS3",
